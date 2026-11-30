@@ -39,7 +39,7 @@ const App = () => {
       <div className='flex justify-center gap-5 items-center'>
         <button
         style={{opacity: index == 1?0.5:1}}
-          className='bg-black text-sm cursor-pointer active:scale-95 rounded-xl px-4 py-2 font-semibold'
+          className='bg-black text-sm cursor-pointer active:scale-95 rounded-xl px-4 py-2 font-semibold hover:bg-red-500'
           onClick={()=>{
             if(index>1){
               setIndex(index-1)
@@ -51,7 +51,7 @@ const App = () => {
         </button>
         <h4>Page{index}</h4>
         <button
-          className='bg-black text-sm cursor-pointer active:scale-95 rounded-xl px-4 py-2 font-semibold'
+          className='bg-black text-sm cursor-pointer active:scale-95 rounded-xl px-4 py-2 font-semibold hover:bg-red-500'
           onClick={()=>{
             setIndex(index+1)
             setUserData([])
